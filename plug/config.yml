@@ -1,0 +1,9 @@
+# Real hours between two rescues for the same player.
+hours-between-rescues: 24
+# What a gremlin may keep as a tip: one single piece, only if you had at least two, never anything named or enchanted. First match wins.
+tips: [carrot, potato, rotten_flesh, poisonous_potato, wheat_seeds, beetroot_seeds, stick, dirt, cobblestone, cobbled_deepslate, gravel, sand, netherrack, bone, string, feather, kelp, sweet_berries, bread, torch, andesite, diorite, granite, tuff]
+
+# Where Java players download the gremlins' look (lostfound-java.zip). Empty: they see a plain fox.
+# It must be the exact file from the same build as the plugin. "local" only works for someone playing on the same computer as the server.
+# After changing it, type: gremlin pack
+java-pack-url: ""

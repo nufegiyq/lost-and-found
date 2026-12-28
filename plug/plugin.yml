@@ -1,0 +1,16 @@
+name: LostAndFound
+version: 0.2.0
+main: lostfound.LostFoundPlugin
+api-version: '26.3'
+softdepend: [Geyser-Spigot, Essentials]
+description: Five gremlins who bring back what you lost when you died
+commands:
+  gremlin:
+    description: Call the gremlin who is keeping your things
+    usage: /gremlin
+    permission: lostfound.use
+permissions:
+  lostfound.use:
+    default: true
+  lostfound.admin:
+    default: op
