@@ -8,12 +8,6 @@ for Java and Bedrock players on the same server.
 |---|---|---|---|---|
 | ![The Clerk](cards/clerk.png) | ![The Moss One](cards/moss-one.png) | ![The Barrel](cards/barrel.png) | ![The Gopher](cards/gopher.png) | ![The Pack Rat](cards/pack-rat.png) |
 
-> **Made with AI.** The idea is mine. I chose which characters to keep, agreed the rules and tested them
-> in game. Claude Code, an AI, wrote the code, drew the gremlins and their cards, and came up with their
-> names and jokes. No image generator was used: every shape and coat is drawn by the code in this
-> repository. I didn't knowingly copy any other artist's work or any other mod. I can't help that AI
-> models were trained on things real people made, and I get why that bothers some people.
-
 ## What happens when you die
 
 1. A gremlin takes your things before they hit the ground. Lava, the void, the Nether and the End are all fine.
@@ -90,6 +84,10 @@ If you change how they look, your `lostfound-java.zip` will be different, so hos
 
 If you think one of them looks like someone's work, please open an issue here. I'll credit the artist and
 reach out to ask their permission.
+
+## Credits
+
+Designed and playtested by nufegiyq, built with Claude Code.
 
 ## License
 
